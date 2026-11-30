@@ -1,6 +1,8 @@
 # Classroom Studio 8.1.0 — simplified workflows
 
-Date: November 30, 2026. Regular installed-app update; not a preview.
+Date: November 30, 2026. Planned regular installed-app update.
+
+**Release status: source saved; installer not published.** GitHub Actions artifact storage is full. Final Windows validation and asset publication remain pending. Existing released versions are unchanged.
 
 ## Approved scope
 
@@ -34,7 +36,16 @@ Date: November 30, 2026. Regular installed-app update; not a preview.
 
 ## Verification
 
-Local Python 3.12 verification: **431 unit/integration tests passed**, including strict SQLite connection cleanup. Static error checks and compilation passed. The real Tk smoke completed with no callback errors, covering light/dark themes, 100/125/150% scaling, the new flows and existing close/cleanup behavior. Native Windows source, installer and packaged-app verification will run before publication; its results and asset digests are appended when complete.
+- **431 unit/integration tests passed** locally (Python 3.12), on GitHub Ubuntu (Python 3.13), and on GitHub Windows (Python 3.13), including strict SQLite connection cleanup.
+- Static error checks and compilation passed. The dependency audit checked 41 packages and found no known vulnerabilities.
+- The full Studio interface smoke passed locally on Python 3.12 and 3.13 and on the Windows source build. No callback errors. It covers light/dark themes, 100/125/150% scaling, the new flows, no downgrade controls, close-button failures and unchanged blueprints.
+- Randomized imports, district evidence, missing-grade repair and grade-column/curve regressions passed separately on Python 3.13 with no callback errors. Evidence is under [verification_8_1_0](verification_8_1_0/).
+- The first combined legacy smoke still expected the old standards workflow and button label; those fixtures are corrected, and inherited standards are now explicitly checked. A local combined stress run subsequently hit a native Tk crash. The individual remaining workflows passed, but a clean final native run is still required; this is not a passed full installer qualification.
+- The initial Windows run built the executables and installer. Its superseded run was cancelled during native verification after artifact storage was confirmed full, to avoid spending additional build allowance. GitHub also rejected diagnostic artifact upload. No installer from that run was published.
+
+### Resume publication
+
+Once artifact storage is available, dispatch **Tests and dependency audit** and **Build Windows app** from the current `main` branch. Do not rerun the superseded initial commit. Complete native install/reinstall/uninstall, in-place upgrade and packaged Studio checks, verify the signed manifest against the installer, then upload assets and publish the saved `v8.1.0` release draft. The final fixture/evidence commit skips automatic CI deliberately while uploads are blocked. No build artifacts or historical releases were deleted.
 
 Checks cover batch atomicity, local-curve preservation, unchanged duplicate imports, pending/excused/missing distinctions, stale grading term/context rejection, unresolved mapping validation, class-scoped Today data, module selection memory, multi-selection retention, Guided home scope changes, combined CSV review, appearance/data routes, close-button failures, light/dark scaling, Classic navigation and unchanged blueprints.
 

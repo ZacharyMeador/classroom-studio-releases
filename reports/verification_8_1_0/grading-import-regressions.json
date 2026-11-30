@@ -1,0 +1,50 @@
+{
+  "smoke_randomized_assessments": {
+    "student_analysis_button_imports_status": true,
+    "question_first_confirms_points": true,
+    "unified_dialog_at_100_125_150_percent": true,
+    "resizing_dialog_has_no_callback_errors": true,
+    "cancel_is_read_only": true,
+    "student_and_question_editors_exclude_unassigned": true,
+    "unanswered_is_zero": true,
+    "analysis_and_publish_use_assigned_counts": true,
+    "preimport_backup_is_valid": true,
+    "current_workspace_is_valid": true
+  },
+  "smoke_assessment_evidence": {
+    "unified_button_detects_district_reports": true,
+    "review_cancel_is_read_only": true,
+    "import_review_at_100_125_150_percent": true,
+    "resizing_has_no_callback_errors": true,
+    "district_percentages_not_editable_as_points": true,
+    "overview_and_standards_show_evidence": true,
+    "unknown_subgroups_separate": true,
+    "publishing_uses_reported_totals": true,
+    "classic_scoring_view_available": true
+  },
+  "smoke_missing_grades": {
+    "blank_grid_entry_counts_as_zero": true,
+    "cancel_preserves_workspace": true,
+    "failed_save_preserves_grades_and_undo": true,
+    "repair_preserves_originals_and_creates_backup": true,
+    "repair_undo_redo_persists": true,
+    "export_contains_zero_and_earned_scores": true,
+    "weighted_course_total_includes_missing": true
+  },
+  "smoke_grade_columns": {
+    "scrolled_header_opens_correct_column_menu": true,
+    "keyboard_column_menu": true,
+    "cancel_curve_preserves_grades": true,
+    "failed_curve_save_preserves_grades_and_history": true,
+    "add_points_includes_missing_zeros_with_backup_and_undo": true,
+    "combine_picker_routes_explicit_columns": true,
+    "filtered_combine_reveals_saved_result": true,
+    "duplicate_is_independent_and_undoable": true,
+    "column_inclusion_and_order_persist": true,
+    "clear_column_preserves_excused_and_undo": true,
+    "export_targets_only_clicked_column": true,
+    "delete_targets_one_column_and_undo_restores_scores": true,
+    "curve_form_and_preview_at_100_125_150_percent": true
+  },
+  "callback_errors": []
+}

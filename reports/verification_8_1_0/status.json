@@ -1,0 +1,19 @@
+{
+  "version": "8.1.0",
+  "release_status": "Not published",
+  "implemented_source_commit": "516d7f26f2922e7b876c1f366e7ea0bac734b8cf",
+  "unit_tests": 431,
+  "unit_tests_local_python_312": "passed",
+  "unit_tests_github_ubuntu_python_313": "passed",
+  "unit_tests_github_windows_python_313": "passed",
+  "studio_gui_local_python_313": "passed",
+  "studio_gui_windows_source": "passed",
+  "remaining_grading_import_gui_regressions": "passed separately with no callback errors",
+  "dependency_audit": "41 packages, no known vulnerabilities",
+  "combined_legacy_gui_suite": "Requires final native rerun; obsolete workflow fixtures corrected, local combined run encountered native Tk crash",
+  "native_installer_verification": "Incomplete: superseded run cancelled after storage quota failure was confirmed",
+  "artifact_upload": "Blocked: GitHub Actions artifact storage quota exceeded",
+  "source_run": "https://github.com/ZacharyMeador/classroom-studio/actions/runs/46438445825",
+  "windows_run": "https://github.com/ZacharyMeador/classroom-studio/actions/runs/46438445976",
+  "next_step": "After storage is available, dispatch both workflows from current main; complete native install/reinstall/uninstall, upgrade, and packaged Studio checks; verify installer manifest and publish saved v8.1.0 draft. Do not rerun the superseded SHA."
+}
